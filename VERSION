@@ -1,0 +1,37 @@
+commit b1ad269b066285550ba33658fab5ceb87eaaaa31
+Author: Tim R <tirichards@google.com>
+Date:   Fri Oct 29 15:54:52 2021 -0700
+
+    Variants editor (#2929)
+    
+    * ensure materials are loaded before creating thumbnails
+    
+    * Add variant selector to material panel
+    
+    * Variants selector is nested in variants tab
+    
+    * interim variant editor
+    
+    * Variant selection working
+    Display of material list based on variant working
+    Fix issue where selecting a material occurs after dragging.
+    
+    * rearranged layout of variant and material selectors
+    
+    * remove unused css
+    
+    * Removed unused dialog
+    
+    * Fixes test failure
+    Adds variant tests.
+    
+    * Adds `gltfIndex` and `isActive` to Material API
+    Uses the new API in material_panel to implement variant selection, and to filter materials by active material.
+    
+    * Updates per feedback
+    
+    * Moves variants into it's own tab
+    
+    * updates per feedback
+    
+    * fix test
